@@ -1,0 +1,17 @@
+{
+  "name": "tds-6",
+  "version": "1.0.0",
+  "description": "**Full 10/10 Assignment Solutions Guide 🚀**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.62.1",
+    "seedrandom": "^3.0.5"
+  }
+}
